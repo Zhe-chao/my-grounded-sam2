@@ -1,0 +1,41 @@
+# ----------------------------
+# PyTorch (CUDA 12.1 / cu121)
+# ----------------------------
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.5.1+cu121
+torchvision==0.20.1+cu121
+torchaudio==2.5.1+cu121
+
+# ----------------------------
+# Core runtime deps (app.py imports)
+# ----------------------------
+numpy==1.26.4
+opencv-python==4.10.0.84
+gradio==4.44.1
+supervision==0.23.0
+Pillow==10.4.0
+tqdm==4.66.5
+
+# ----------------------------
+# HuggingFace GroundingDINO (transformers)
+# ----------------------------
+transformers==4.46.0
+accelerate==1.0.1
+huggingface-hub==0.26.2
+safetensors==0.4.5
+tokenizers==0.20.1
+sentencepiece==0.2.0
+
+# ----------------------------
+# Video / utils robustness (often needed by demo/utils)
+# ----------------------------
+imageio==2.36.1
+imageio-ffmpeg==0.5.1
+PyYAML==6.0.2
+requests==2.32.3
+
+# ----------------------------
+# Install Grounded-SAM-2 project itself
+# (Run this requirements.txt from repo root)
+# ----------------------------
+-e .
